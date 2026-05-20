@@ -1,5 +1,3 @@
-/* src/index.css */
-
 body {
   margin: 0;
   font-family: Arial, Helvetica, sans-serif;
@@ -203,33 +201,98 @@ input:disabled {
 
 @media (max-width: 700px) {
   .page {
-    padding: 18px 12px;
+    padding: 12px 10px;
   }
 
   h1 {
-    font-size: 28px;
+    font-size: 24px;
+    margin-bottom: 16px;
+    line-height: 1.15;
+  }
+
+  h2 {
+    font-size: 18px;
+    margin-bottom: 14px;
   }
 
   .card {
-    padding: 18px;
+    padding: 14px;
+    border-radius: 12px;
+    margin-bottom: 16px;
   }
 
-  .results-box {
-    grid-template-columns: 1fr;
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 14px;
   }
 
-  .result-item {
-    flex-direction: column;
-    align-items: flex-start;
+  .field {
+    min-height: auto;
+    gap: 4px;
+    font-size: 13px;
+    min-width: 0;
   }
 
-  .result-item strong {
-    text-align: left;
+  .field > span {
+    min-height: auto;
+  }
+
+  .input-row {
+    min-height: auto;
+    gap: 5px;
+    width: 100%;
+  }
+
+  .input-row input,
+  .input-row select {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    height: 34px;
+    padding: 5px 8px;
+    font-size: 14px;
+  }
+
+  .input-row b {
+    font-size: 12px;
+  }
+
+  .month-select {
+    width: 80px !important;
+    min-width: 80px !important;
   }
 
   .formulation-select,
   .altitude-select {
     width: 100% !important;
-    min-width: 100% !important;
+    min-width: 0 !important;
+  }
+
+  .result-main {
+    margin-top: 16px;
+    padding: 12px;
+    font-size: 17px;
+  }
+
+  .results-box {
+    grid-template-columns: 1fr;
+    margin-top: 16px;
+  }
+
+  .result-item {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  .info,
+  .alerts {
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  .reference {
+    font-size: 11px;
+    line-height: 1.5;
+    margin-top: 12px;
   }
 }
